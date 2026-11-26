@@ -4,7 +4,7 @@
 | Technology | Used for |
 |---|---|
 | **React Native** | Building the mobile app UI with React components that render as native Android/iOS views |
-| **Expo (SDK 57)** | Development tooling: running the app on a phone with Expo Go, access to native features (camera, notifications) without native code, and cloud builds with EAS |
+| **Expo (SDK 57)** | Development tooling: running the app on a phone with Expo Go, access to native features (camera, notifications) without native code
 | **TypeScript** | Static typing for the data model (`Product`, `Recipe`), navigation routes and component props, so many errors are caught before running the app |
 
 ### User interface
