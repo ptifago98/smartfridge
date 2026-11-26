@@ -35,6 +35,3 @@
 |---|---|
 | **Open Food Facts** | Free product database: gets a product's name, brand and photo from its barcode |
 | **TheMealDB** | Free recipe database: recipes by ingredient and full recipe details. Several ingredients are combined by running one search per ingredient and ranking recipes by how many they use |
-| **patch-package** | Applies a small fix to `expo-notifications` to work around a known Expo Go 57 crash on Android |
-| **ESLint / `tsc --noEmit` / expo-doctor** | Code style, type checking and dependency checks |
-| **EAS Build** | Cloud build of an installable Android APK |
