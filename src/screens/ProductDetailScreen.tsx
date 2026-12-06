@@ -54,12 +54,6 @@ export default function ProductDetailScreen({ navigation, route }: RootStackScre
       {!!product.barcode && <Text>Barcode: {product.barcode}</Text>}
 
       <>
-    <Button icon="bell-ring-outline" onPress={() => scheduleTestReminder(product.name)}>
-      Test reminder (10 s)
-    </Button>
-    <Button icon="format-list-bulleted" onPress={logScheduledReminders}>
-      Log scheduled reminders
-    </Button>
   </>
 
       <Button mode="contained" icon="check" onPress={() => markAs('consumed')}>
